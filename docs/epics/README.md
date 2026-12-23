@@ -36,12 +36,12 @@ Each epic depends only on epics above it. The "Brief items" column lists the req
 | ID | File | Title | One-line goal | Depends on | Brief items |
 |---|---|---|---|---|---|
 | E00 | [E00-foundation-and-ci.md](E00-foundation-and-ci.md) | Foundation and CI | Both repos exist, a hello-world client and server are live, and no code reaches `main` without a green CI run. | — | R2.5 (env part), R5.2 (skeleton), R5.3 |
-| E01 | `E01-auth-and-jwt.md` | Authentication and JWT | A person can register, log in with email or Google, receive a server-issued JWT, and reach private pages and APIs only when logged in. | E00 | R2.1, R2.2, R2.3, R2.4, R2.5 |
-| E02 | `E02-roles-and-admin.md` | Roles and admin control | Each role lands on its own dashboard with its own menu, and the admin can list users, change a role and block a user. | E01 | R1.1, R1.2, R1.4 |
-| E03 | `E03-events-crud-and-listing.md` | Events CRUD and listing | Organizers create, edit and delete their own events, and anyone can search, filter, sort and page through events on the server. | E02 | R3.1 (events), R3.2, R3.3, R3.4 |
-| E04 | `E04-booking-and-payment.md` | Booking and Stripe payment | An attendee opens an event, books tickets, pays with Stripe, and the server verifies the payment before confirming. Seats never go below zero. | E03 | R3.1 (bookings), R4.1, R4.2, R4.3 |
-| E05 | `E05-dashboards-and-history.md` | Dashboards, stats and history | Every dashboard shows real numbers, attendees see their booking history with payment status, and the admin sees every payment. | E04 | R1.3, R4.4 |
-| E06 | `E06-polish-and-submission.md` | Polish, deployment and submission | The app works on mobile, tablet and desktop with loading, empty and error states, reloads cleanly on the live site, and the README covers every required item. | E05 | R5.1, R5.2, R5.4 |
+| E01 | [E01-auth-and-jwt.md](E01-auth-and-jwt.md) | Authentication and JWT | A person can register, log in with email or Google, receive a server-issued JWT, and reach private pages and APIs only when logged in. | E00 | R2.1, R2.2, R2.3, R2.4, R2.5 |
+| E02 | [E02-roles-and-admin.md](E02-roles-and-admin.md) | Roles and admin control | Each role lands on its own dashboard with its own menu, and the admin can list users, change a role and block a user. | E01 | R1.1, R1.2, R1.4 |
+| E03 | [E03-events-crud-and-listing.md](E03-events-crud-and-listing.md) | Events CRUD and listing | Organizers create, edit and delete their own events, and anyone can search, filter, sort and page through events on the server. | E02 | R3.1 (events), R3.2, R3.3, R3.4 |
+| E04 | [E04-booking-and-payment.md](E04-booking-and-payment.md) | Booking and Stripe payment | An attendee opens an event, books tickets, pays with Stripe, and the server verifies the payment before confirming. Seats never go below zero. | E03 | R3.1 (bookings), R4.1, R4.2, R4.3 |
+| E05 | [E05-dashboards-and-history.md](E05-dashboards-and-history.md) | Dashboards, stats and history | Every dashboard shows real numbers, attendees see their booking history with payment status, and the admin sees every payment. | E04 | R1.3, R4.4 |
+| E06 | [E06-polish-and-submission.md](E06-polish-and-submission.md) | Polish, deployment and submission | The app works on mobile, tablet and desktop with loading, empty and error states, reloads cleanly on the live site, and the README covers every required item. | E05 | R5.1, R5.2, R5.4 |
 
 Optional bonus work (PDF ticket download, email on payment) is not in any epic. It is done only if E06 finishes with time left.
 
